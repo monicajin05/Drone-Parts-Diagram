@@ -2,7 +2,7 @@ const data = {
   frame: {
     title: "Frame",
     img: "frame.png",
-    text: "The frame is the sturdy structure (usually carbon fibre) that holds all of the dron's components together."
+    text: "The frame is the sturdy structure (usually carbon fibre) that holds all of the drone's components together."
   },
   fc: {
     title: "Flight Controller and ESC",
