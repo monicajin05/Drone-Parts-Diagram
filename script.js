@@ -23,6 +23,23 @@ const data = {
     title: "Radio Receiver",
     img: "rx.png",
     text: "The receiver receives signals from the transmitter and sends them to the flight controller."
+  },
+  capacitor: {
+    title: "Capacitor",
+    img: "capacitor.png",
+    text: "The capacitor smooths out voltage spikes and electrical noise from the motors and ESCs, helping protect components and ensuring a clean video signal."
+  },
+
+  propeller: {
+    title: "Propeller",
+    img: "propeller.png",
+    text: "The propeller spins to generate thrust, allowing the drone to lift off, move, and maneuver in the air."
+  },
+
+  xt60: {
+    title: "XT60 Connector",
+    img: "xt60.png",
+    text: "The XT60 connector connects the battery to the drone, delivering power from the LiPo battery to all electronic components."
   }
 };
 
